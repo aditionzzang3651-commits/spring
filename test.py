@@ -8,3 +8,5 @@
 
 # C:\dongaAI\day0123> pip install matplotlib 
 # C:\dongaAI\day0123> pip install numpy 
+
+print('하하하')
